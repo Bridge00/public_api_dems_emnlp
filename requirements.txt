@@ -1,0 +1,12 @@
+sentence-transformers
+pandas
+sacrebleu
+tenacity
+matplotlib
+together
+rouge
+datasets
+simple_salesforce
+langchain_openai
+langchain_together
+langchain
